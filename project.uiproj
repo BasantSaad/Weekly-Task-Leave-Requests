@@ -1,0 +1,6 @@
+{
+  "Name": "Week 02_Weekly Task_Leave Requests",
+  "ProjectType": "Process",
+  "Description": "Hana in Delta Trading's HR team goes through the leave requests that employees send",
+  "MainFile": "Main.xaml"
+}
